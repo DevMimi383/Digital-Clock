@@ -1,0 +1,39 @@
+ *
+    {
+        margin: 0px;
+        box-sizing: border-box;
+        padding: 0px;
+    }
+    .hero-section
+    {
+      background: url(assets/jplenio-tree-3072431_1920.jpg);
+      background-position: center;
+     background-repeat: no-repeat;
+     background-size: cover;
+     height: 100vh;
+ 
+    }
+   #h1
+   {
+    text-align: center;
+    background-color: black;
+    color: wheat;
+    padding: 20px;
+    font-size: 45px;
+  word-spacing: 20px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+   }
+   .flex-box
+   {
+    display: flex;
+    justify-content: center;
+    height: 85%;
+    align-items: center;
+   }
+   #clock
+   {
+    font-size: 85px;
+    background-color: rgba(179, 122, 16, 0.71);
+    padding: 30px 40px 30px 40px;
+    
+   }
